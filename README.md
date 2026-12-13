@@ -1,5 +1,5 @@
 # LegacyDock Packs
-[![Follow Anthony](https://img.shields.io/badge/Follow-@anthonydavenprt-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/anthonydavenprt) [![Follow Kang](https://img.shields.io/badge/Follow-@KangBlanc__-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/KangBlanc_)
+[![Follow Anthony](https://img.shields.io/badge/Follow-Anthony-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/anthonydavenprt) [![Follow Kang](https://img.shields.io/badge/Follow-Kang Blanc__-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/KangBlanc_)
 
 A growing collection of icon packs for **LegacyDock**, bringing the distinctive designs of classic Mac OS X releases back to modern macOS.
 
