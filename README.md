@@ -3,7 +3,7 @@
 
 A growing collection of icon packs for **LegacyDock**, bringing the distinctive designs of classic Mac OS X releases back to modern macOS.
 
-From the early days of Aqua to the beautifully detailed icons of Snow Leopard, this repository aims to preserve and celebrate Apple's classic visual identity.
+From the early days of Aqua to the beautifully detailed icons of Snow Leopard, this repo aims to preserve and celebrate Apple's classic visual identity.
 
 ## 📦 Available Icon Packs
 
