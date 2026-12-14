@@ -33,7 +33,7 @@ From the early days of Aqua to the beautifully detailed icons of Snow Leopard, t
 
 This collection is an ongoing project. Some icon packs may be incomplete, contain missing icons or receive further refinements over time.
 
-Suggestions, corrections and contributions are always welcome through GitHub Issues.
+Suggestions, corrections & contributions are always welcome through GitHub Issues.
 
 ## ⚖️ Disclaimer
 
