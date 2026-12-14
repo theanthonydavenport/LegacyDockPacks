@@ -3,9 +3,16 @@
 </p>
 <h1 align="center">LegacyDock Packs</h1>
 
-[![Follow Anthony](https://img.shields.io/badge/Follow-Anthony-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/anthonydavenprt) [![Follow Kang Blanc](https://img.shields.io/badge/Follow-Kang%20Blanc-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/KangBlanc_)
+<p align="center">
+  <a href="https://x.com/anthonydavenprt">
+    <img alt="Follow Anthony" src="https://img.shields.io/badge/Follow-Anthony-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+  </a>
+  <a href="https://x.com/KangBlanc_">
+    <img alt="Follow Kang Blanc" src="https://img.shields.io/badge/Follow-Kang%20Blanc-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+  </a>
+</p>
 
-A growing collection of icon packs for **LegacyDock**, bringing the distinctive designs of classic Mac OS X releases back to modern macOS.
+A growing collection of icon & dock packs for **LegacyDock**, bringing the distinctive designs of classic Mac OS X releases back to modern macOS.
 
 From the early days of Aqua to the beautifully detailed icons of Snow Leopard, this repo aims to preserve and celebrate Apple's classic visual identity.
 
