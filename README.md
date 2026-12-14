@@ -1,4 +1,5 @@
-# LegacyDock Packs
+# LegacyDock Packs <img width="512" height="512" alt="legacydock-icon-v2" src="https://github.com/user-attachments/assets/1f6b7d33-8fe0-46f9-9576-99f7877d4ba0" />
+
 [![Follow Anthony](https://img.shields.io/badge/Follow-Anthony-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/anthonydavenprt) [![Follow Kang Blanc](https://img.shields.io/badge/Follow-Kang%20Blanc-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/KangBlanc_)
 
 A growing collection of icon packs for **LegacyDock**, bringing the distinctive designs of classic Mac OS X releases back to modern macOS.
