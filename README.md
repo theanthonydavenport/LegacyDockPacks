@@ -1,4 +1,4 @@
-# LegacyDock Packs <img width="64" height="64" alt="legacydock-icon-v2" src="https://github.com/user-attachments/assets/1f6b7d33-8fe0-46f9-9576-99f7877d4ba0" />
+# LegacyDock Packs <img width="503" height="387" alt="legacydock-icon-v2" src="https://github.com/user-attachments/assets/06e9dc71-dbc6-4bad-b266-d1e1e2c66989" />
 
 [![Follow Anthony](https://img.shields.io/badge/Follow-Anthony-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/anthonydavenprt) [![Follow Kang Blanc](https://img.shields.io/badge/Follow-Kang%20Blanc-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/KangBlanc_)
 
