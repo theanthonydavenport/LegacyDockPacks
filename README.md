@@ -21,9 +21,10 @@ From the early days of Aqua to the beautifully detailed icons of Snow Leopard, t
 | Icon Pack | Original Release | Download |
 |---|---|---|
 | Mac OS X Jaguar | 2002 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.2Jaguar.legacyicons) |
-| Mac OS X Tiger | 2005 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.4%20Tiger.legacyicons) |
+| Mac OS X Tiger | 2005 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.4Tiger.legacyicons) |
 | Mac OS X Snow Leopard | 2009 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/SnowLeopard.legacyicons) |
-| Mac OS X Mavericks | 2013 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.9Mavericks.legacyicons) |
+| OS X Mountain Lion | 2012 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.8MountainLion.legacyicons) |
+| OS X Mavericks | 2013 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.9Mavericks.legacyicons) |
 
 ## 📥 Installation
 
