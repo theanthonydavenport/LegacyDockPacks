@@ -27,6 +27,7 @@ From the early days of Aqua to the beautifully detailed icons of Snow Leopard, t
 | OS X Mountain Lion | 2012 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.8MountainLion.legacyicons) |
 | OS X Mavericks | 2013 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.9Mavericks.legacyicons) |
 | OS X El Capitan | 2015 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.11ElCapitan.legacyicons) |
+| macOS Mojave | 2018 | [Download](https://raw.githubusercontent.com/theanthonydavenport/LegacyDockPacks/main/Icon%20Packs/10.14Mojave.legacyicons) |
 
 ## 📥 Installation
 
